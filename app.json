@@ -1,0 +1,26 @@
+{
+  "expo": {
+    "name": "Workout",
+    "slug": "workout",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "dark",
+    "splash": {
+      "backgroundColor": "#101110"
+    },
+    "android": {
+      "package": "com.vectorvenka7.workout",
+      "versionCode": 1,
+      "adaptiveIcon": {
+        "backgroundColor": "#B9F34A"
+      }
+    },
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.vectorvenka7.workout"
+    },
+    "plugins": [
+      "expo-status-bar"
+    ]
+  }
+}
